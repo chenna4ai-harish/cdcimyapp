@@ -1,0 +1,19 @@
+GOOGLE_API_KEY=AIzaSyCtmpUc0e3uVnblxyqMkFu-WaGPWZBQKY4# Python
+__pycache__/
+
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+# GenAI / Large Files
+*.log
+.cache/
+.pytest_cache/
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+# Docker
+.dockerignore
+FILE_SEARCH_STORE_NAME=fileSearchStores/datafolderstore-9gjdnrmxf4i9
